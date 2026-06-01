@@ -1,0 +1,22 @@
+[
+  {
+    "content": "Експортувати MongoDB колекції як JSON файли в /app/backend/db_seed/",
+    "status": "in_progress"
+  },
+  {
+    "content": "Додати db_seed/__init__.py з функцією seed_from_json_if_empty()",
+    "status": "pending"
+  },
+  {
+    "content": "Підключити в server.py startup перед існуючими mock seeders",
+    "status": "pending"
+  },
+  {
+    "content": "Перевірити що імпорт працює на чистій БД",
+    "status": "pending"
+  },
+  {
+    "content": "Пуш всього коду на https://github.com/ank645390-star/fffff",
+    "status": "pending"
+  }
+]
